@@ -9,13 +9,13 @@
 
 **Un actor, un panel de controles y un entorno completo: montañas, ríos, caminos, puentes y bosque.**
 
-[Qué hace](#-qué-hace) · [Galería](#-galería) · [Cómo funciona](#-cómo-funciona) · [Rendimiento](#-rendimiento) · [Uso y créditos](#-uso-y-créditos)
+[Qué hace](#-qué-hace) · [Pruébalo](#-pruébalo) · [Galería](#-galería) · [Cómo funciona](#-cómo-funciona) · [Rendimiento](#-rendimiento) · [Uso y créditos](#-uso-y-créditos)
 
 </div>
 
 > [!IMPORTANT]
-> **Este repositorio es una muestra de portfolio.** Lo publico solo para enseñar mis habilidades como Technical Artist. No es un producto, no tiene soporte y no se ofrece para usarlo, redistribuirlo ni venderlo.
-> Los packs de arte de terceros **no están incluidos**, así que al descargarlo faltarán árboles, rocas, vallas, el filtro de dibujo y el personaje.
+> **Este repositorio es una muestra de portfolio.** Lo publico solo para enseñar mis habilidades como Technical Artist. Puedes descargarlo y probarlo, pero no es un producto, no tiene soporte y no se permite redistribuirlo ni venderlo.
+> Los packs de arte de terceros **no están incluidos**, así que al descargarlo faltarán árboles, rocas, vallas, el filtro de dibujo y el personaje. El suelo y el puente usan texturas propias más sencillas.
 
 ---
 
@@ -39,6 +39,22 @@
 *El mismo terreno, cambiando solo el ambiente*
 
 </div>
+
+## 🚀 Pruébalo
+
+**[⬇️ Descargar Terranoir v1.0](https://github.com/CrownWiZ/Terranoir/releases/latest)** · necesita Unreal Engine 5.9
+
+1. Descarga `Terranoir-v1.0.zip` y descomprímelo. No uses «Source code»: no trae los assets.
+2. Abre `Terranoir.uproject`. La primera vez tarda, y Unreal avisará de que faltan archivos: son los packs de terceros.
+3. Selecciona el actor `Forge` y cambia `Seed`, `HillHeight`, `RiverCount` o `PathCount`. `Lvl_Forge_Unido` tiene los terrenos unidos y el puente.
+
+<details>
+<summary><b>Así se ve la descarga, sin los packs</b></summary>
+<br>
+
+![](docs/img/demo_sin_packs.jpg)
+
+</details>
 
 ## 📷 Galería
 
@@ -88,7 +104,7 @@ El viento de los árboles invalidaba sus sombras virtuales en cada fotograma. Ai
 
 ## 📄 Uso y créditos
 
-- **© CrownWiZ. Todos los derechos reservados.** Puedes ver el contenido para valorar mi trabajo; para cualquier otro uso, pregúntame antes.
+- **© CrownWiZ. Todos los derechos reservados.** Puedes ver el contenido y probarlo para valorar mi trabajo; para cualquier otro uso, pregúntame antes.
 - **Arte de terceros, visible en las capturas y no incluido aquí.** Pertenece a sus autores:
   - Vegetación, rocas y vallas: *Stylized Forest*, de [SilverSet Studios](https://www.fab.com/sellers/SilverSet%20Studios).
   - Filtro de dibujo: [*Stylized Toon Shader*](https://www.fab.com/listings/150bf056-1900-4ca0-8e75-e615ab354023), de Paraminder Dhiman.
