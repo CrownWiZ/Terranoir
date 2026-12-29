@@ -88,6 +88,8 @@ El viento de los árboles invalidaba sus sombras virtuales en cada fotograma. Ai
 ## 📄 Uso y créditos
 
 - **© CrownWiZ. Todos los derechos reservados.** Puedes ver el contenido para valorar mi trabajo; para cualquier otro uso, pregúntame antes.
-- **Arte de terceros, visible en las capturas y no incluido aquí:** vegetación, rocas y vallas de *StylizedForest*, y filtro de dibujo *StylizedToon*. Pertenecen a sus autores.
+- **Arte de terceros, visible en las capturas y no incluido aquí.** Pertenece a sus autores:
+  - Vegetación, rocas y vallas: *Stylized Forest*, de [SilverSet Studios](https://www.fab.com/sellers/SilverSet%20Studios).
+  - Filtro de dibujo: [*Stylized Toon Shader*](https://www.fab.com/listings/150bf056-1900-4ca0-8e75-e615ab354023), de Paraminder Dhiman.
 - **Personaje:** plantilla Third Person de Epic Games, tampoco incluida.
 - Unreal Engine es una marca de Epic Games. Este proyecto no está afiliado a Epic Games.
