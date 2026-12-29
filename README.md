@@ -62,15 +62,7 @@
 
 ## 🔧 Cómo funciona
 
-```mermaid
-flowchart LR
-    A["BP_Forge<br/>controles del artista"] --> B["PCG_Forge<br/>grafo de generación"]
-    P["Caminos y ríos<br/>dibujados a mano"] --> B
-    B --> T["Terreno<br/>malla y colisión"]
-    B --> V["Vegetación, rocas<br/>y vallas"]
-    B --> R["Ríos y puentes"]
-    N["Terreno vecino"] -.->|misma altura en la unión| T
-```
+![Flujo de Forge: los controles y los trazados a mano alimentan el grafo, que genera el terreno, la vegetación, los ríos y los puentes](docs/img/flujo.svg)
 
 | Pieza | Función |
 |---|---|
