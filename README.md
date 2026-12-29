@@ -69,7 +69,7 @@ flowchart LR
     B --> T["Terreno<br/>malla y colisión"]
     B --> V["Vegetación, rocas<br/>y vallas"]
     B --> R["Ríos y puentes"]
-    N["Terreno vecino"] -. "misma altura en la unión" .- T
+    N["Terreno vecino"] -.->|misma altura en la unión| T
 ```
 
 | Pieza | Función |
