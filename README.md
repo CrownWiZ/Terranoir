@@ -70,6 +70,7 @@
 | `Content/Forge/PCG_Forge` | Relieve, reparto de piezas, caminos, ríos y puentes |
 | `Tools/forge_grass.py` | Crea por código la hierba, las flores, las piezas del puente y los materiales |
 | `Tools/forge_test*.py` | 89 comprobaciones automáticas: semilla, apoyos, uniones, puentes y colisión |
+| `Tools/forge_report.py` | Informe de solo lectura: piezas, triángulos, sombras y colisiones, con qué revisar ([ejemplo](docs/informe_Lvl_Forge_Unido.md)) |
 
 **Un problema interesante: unir terrenos sin escalón.** Cerca de un lado conectado, la altura deja de depender de cada terreno y pasa a depender solo de la posición en el mundo. Así los dos vecinos calculan lo mismo sin comunicarse. La mayor diferencia medida en una unión es de 0,5 cm.
 
